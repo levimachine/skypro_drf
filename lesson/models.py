@@ -1,8 +1,6 @@
 from django.db import models
 
-from course.models import Course
-
-NULLABLE = {'blank': True, 'null': True}
+from course.models import Course, NULLABLE
 
 
 # Create your models here.
