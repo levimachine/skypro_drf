@@ -1,0 +1,137 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Poetry virtualenv (common setup: .venv in project root)
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+# If you collect static to a folder in project, ignore it:
+staticfiles/
+# user uploaded files
+media/
+# Django migrations cache
+*.pyc
+*/migrations/__pycache__/
+# optionally ignore migrations (many projects commit migrations; remove if you want to keep them)
+# */migrations/*.py
+
+# Environment variables
+.env
+.env.*    # .env.local, .env.test, etc.
+secrets.json
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor backups
+*~
+*.swp
+*.swo
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+
+# Pyre
+.pyre/
+
+# Profiler
+.prof
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Docker
+docker-compose.override.yml
+.env.docker
+
+# Ignore build artifacts from front-end tools (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code extensions that might store state
+.history/
+
+# Optional: IDE-specific run configurations
+.vscode/
+.idea/
+
+# Lockfiles you should keep in repo:
+# - pyproject.toml (commit)
+# - poetry.lock (commit)
