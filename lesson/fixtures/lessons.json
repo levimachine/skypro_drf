@@ -1,0 +1,35 @@
+[
+  {
+    "model": "lesson.lesson",
+    "pk": 1,
+    "fields": {
+      "title": "Введение в курс",
+      "description": "Обзор структуры курса, целей и результатов обучения.",
+      "preview": null,
+      "video_url_path": null,
+      "course": 1
+    }
+  },
+  {
+    "model": "lesson.lesson",
+    "pk": 2,
+    "fields": {
+      "title": "Основы Python",
+      "description": "Разбор базового синтаксиса, типов данных и переменных.",
+      "preview": null,
+      "video_url_path": null,
+      "course": 1
+    }
+  },
+  {
+    "model": "lesson.lesson",
+    "pk": 3,
+    "fields": {
+      "title": "Работа с Django",
+      "description": "Знакомство с Django, структура проекта и первые представления.",
+      "preview": null,
+      "video_url_path": null,
+      "course": 2
+    }
+  }
+]

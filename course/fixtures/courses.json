@@ -1,0 +1,29 @@
+[
+  {
+    "model": "course.course",
+    "pk": 1,
+    "fields": {
+      "title": "Python для начинающих",
+      "preview": null,
+      "description": "Базовый курс по Python для тех, кто только начинает изучать программирование."
+    }
+  },
+  {
+    "model": "course.course",
+    "pk": 2,
+    "fields": {
+      "title": "Веб-разработка с Django",
+      "preview": null,
+      "description": "Курс по созданию веб-приложений на Django от основ до практических проектов."
+    }
+  },
+  {
+    "model": "course.course",
+    "pk": 3,
+    "fields": {
+      "title": "Алгоритмы и структуры данных",
+      "preview": null,
+      "description": "Углублённый курс по алгоритмам и структурам данных для практических задач."
+    }
+  }
+]

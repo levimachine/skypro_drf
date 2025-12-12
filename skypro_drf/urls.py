@@ -21,4 +21,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('course.urls', namespace='course')),
     path('', include('lesson.urls', namespace='lesson')),
+    path('', include('users.urls', namespace='users')),
+    path('', include('payment.urls', namespace='payment'))
 ]

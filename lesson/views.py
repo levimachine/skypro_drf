@@ -1,4 +1,3 @@
-from django.shortcuts import render
 from rest_framework.generics import DestroyAPIView, RetrieveAPIView, ListAPIView, UpdateAPIView, CreateAPIView
 from lesson.models import Lesson
 from lesson.serializer import LessonSerializer
