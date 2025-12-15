@@ -6,8 +6,8 @@ from lesson.serializer import LessonSerializer
 
 
 class CourseSerializer(serializers.ModelSerializer):
-    course_lessons_count = serializers.SerializerMethodField()
-    course_lessons_list = LessonSerializer(source='lesson_set', many=True)
+    course_lessons_count = serializers.SerializerMethodField(read_only=True)
+    course_lessons_list = LessonSerializer(source='lesson_set', many=True, read_only=True)
 
     def get_course_lessons_count(self, course):
         return Lesson.objects.filter(course=course).count()
