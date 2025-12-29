@@ -12,3 +12,4 @@ class PaymentListAPIView(ListAPIView):
     filter_backends = [OrderingFilter, DjangoFilterBackend]
     ordering_fields = ('paid_date',)
     filterset_fields = ('payment_method', 'course', 'lesson' )
+
